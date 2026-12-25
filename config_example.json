@@ -1,0 +1,11 @@
+{
+  "llm": {
+    "enabled": true,
+    "base_url": "https://api.deepseek.com/v1",
+    "api_key": "",
+    "model": "deepseek-chat",
+    "temperature": 0.2,
+    "timeout": 8,
+    "max_tokens": 600
+  }
+}
